@@ -1,0 +1,7 @@
+,value
+accuracy,0.7821829472175782
+balanced_accuracy,0.7602658031341744
+macro_f1,0.7565287855501578
+dummy_balanced_accuracy,0.3333333333333333
+cv_balanced_accuracy_mean,0.7539172808208953
+cv_balanced_accuracy_sd,0.008734953766824193

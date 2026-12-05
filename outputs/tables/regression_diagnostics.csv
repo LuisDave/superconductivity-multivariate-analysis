@@ -1,0 +1,13 @@
+,value
+train_r2,0.5778201170383597
+train_adjusted_r2,0.5775469096779303
+train_f_classical,2114.950769006778
+train_f_p_classical,0.0
+cluster_f,635.3701224249703
+cluster_f_p,0.0
+aic,154077.6227636437
+bic,154170.52144386838
+breusch_pagan_p,0.0
+jarque_bera_p,2.3860825095904395e-16
+durbin_watson_row_order,0.8228249930865899
+negative_test_predictions,551.0

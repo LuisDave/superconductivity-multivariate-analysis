@@ -1,0 +1,3 @@
+,scaler,components_90,pc1_ratio
+0,StandardScaler,12,0.38961837000383487
+1,RobustScaler,11,0.2848555398669732

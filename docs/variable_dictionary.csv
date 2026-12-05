@@ -1,0 +1,83 @@
+variable,role,family,description
+number_of_elements,predictor,composición,Número de elementos químicos distintos del compuesto.
+mean_atomic_mass,predictor,masa atómica,Media aritmética de masa atómica de los elementos del compuesto.
+wtd_mean_atomic_mass,predictor,masa atómica,Media aritmética ponderada por composición de masa atómica de los elementos del compuesto.
+gmean_atomic_mass,predictor,masa atómica,Media geométrica de masa atómica de los elementos del compuesto.
+wtd_gmean_atomic_mass,predictor,masa atómica,Media geométrica ponderada por composición de masa atómica de los elementos del compuesto.
+entropy_atomic_mass,predictor,masa atómica,Entropía de la distribución derivada de la propiedad de masa atómica de los elementos del compuesto.
+wtd_entropy_atomic_mass,predictor,masa atómica,Entropía ponderada por composición de masa atómica de los elementos del compuesto.
+range_atomic_mass,predictor,masa atómica,Rango (máximo menos mínimo) de masa atómica de los elementos del compuesto.
+wtd_range_atomic_mass,predictor,masa atómica,Rango de valores ponderados por composición de masa atómica de los elementos del compuesto.
+std_atomic_mass,predictor,masa atómica,Desviación estándar de masa atómica de los elementos del compuesto.
+wtd_std_atomic_mass,predictor,masa atómica,Desviación estándar ponderada por composición de masa atómica de los elementos del compuesto.
+mean_fie,predictor,primera energía de ionización,Media aritmética de primera energía de ionización de los elementos del compuesto.
+wtd_mean_fie,predictor,primera energía de ionización,Media aritmética ponderada por composición de primera energía de ionización de los elementos del compuesto.
+gmean_fie,predictor,primera energía de ionización,Media geométrica de primera energía de ionización de los elementos del compuesto.
+wtd_gmean_fie,predictor,primera energía de ionización,Media geométrica ponderada por composición de primera energía de ionización de los elementos del compuesto.
+entropy_fie,predictor,primera energía de ionización,Entropía de la distribución derivada de la propiedad de primera energía de ionización de los elementos del compuesto.
+wtd_entropy_fie,predictor,primera energía de ionización,Entropía ponderada por composición de primera energía de ionización de los elementos del compuesto.
+range_fie,predictor,primera energía de ionización,Rango (máximo menos mínimo) de primera energía de ionización de los elementos del compuesto.
+wtd_range_fie,predictor,primera energía de ionización,Rango de valores ponderados por composición de primera energía de ionización de los elementos del compuesto.
+std_fie,predictor,primera energía de ionización,Desviación estándar de primera energía de ionización de los elementos del compuesto.
+wtd_std_fie,predictor,primera energía de ionización,Desviación estándar ponderada por composición de primera energía de ionización de los elementos del compuesto.
+mean_atomic_radius,predictor,radio atómico,Media aritmética de radio atómico de los elementos del compuesto.
+wtd_mean_atomic_radius,predictor,radio atómico,Media aritmética ponderada por composición de radio atómico de los elementos del compuesto.
+gmean_atomic_radius,predictor,radio atómico,Media geométrica de radio atómico de los elementos del compuesto.
+wtd_gmean_atomic_radius,predictor,radio atómico,Media geométrica ponderada por composición de radio atómico de los elementos del compuesto.
+entropy_atomic_radius,predictor,radio atómico,Entropía de la distribución derivada de la propiedad de radio atómico de los elementos del compuesto.
+wtd_entropy_atomic_radius,predictor,radio atómico,Entropía ponderada por composición de radio atómico de los elementos del compuesto.
+range_atomic_radius,predictor,radio atómico,Rango (máximo menos mínimo) de radio atómico de los elementos del compuesto.
+wtd_range_atomic_radius,predictor,radio atómico,Rango de valores ponderados por composición de radio atómico de los elementos del compuesto.
+std_atomic_radius,predictor,radio atómico,Desviación estándar de radio atómico de los elementos del compuesto.
+wtd_std_atomic_radius,predictor,radio atómico,Desviación estándar ponderada por composición de radio atómico de los elementos del compuesto.
+mean_Density,predictor,densidad elemental,Media aritmética de densidad elemental de los elementos del compuesto.
+wtd_mean_Density,predictor,densidad elemental,Media aritmética ponderada por composición de densidad elemental de los elementos del compuesto.
+gmean_Density,predictor,densidad elemental,Media geométrica de densidad elemental de los elementos del compuesto.
+wtd_gmean_Density,predictor,densidad elemental,Media geométrica ponderada por composición de densidad elemental de los elementos del compuesto.
+entropy_Density,predictor,densidad elemental,Entropía de la distribución derivada de la propiedad de densidad elemental de los elementos del compuesto.
+wtd_entropy_Density,predictor,densidad elemental,Entropía ponderada por composición de densidad elemental de los elementos del compuesto.
+range_Density,predictor,densidad elemental,Rango (máximo menos mínimo) de densidad elemental de los elementos del compuesto.
+wtd_range_Density,predictor,densidad elemental,Rango de valores ponderados por composición de densidad elemental de los elementos del compuesto.
+std_Density,predictor,densidad elemental,Desviación estándar de densidad elemental de los elementos del compuesto.
+wtd_std_Density,predictor,densidad elemental,Desviación estándar ponderada por composición de densidad elemental de los elementos del compuesto.
+mean_ElectronAffinity,predictor,afinidad electrónica,Media aritmética de afinidad electrónica de los elementos del compuesto.
+wtd_mean_ElectronAffinity,predictor,afinidad electrónica,Media aritmética ponderada por composición de afinidad electrónica de los elementos del compuesto.
+gmean_ElectronAffinity,predictor,afinidad electrónica,Media geométrica de afinidad electrónica de los elementos del compuesto.
+wtd_gmean_ElectronAffinity,predictor,afinidad electrónica,Media geométrica ponderada por composición de afinidad electrónica de los elementos del compuesto.
+entropy_ElectronAffinity,predictor,afinidad electrónica,Entropía de la distribución derivada de la propiedad de afinidad electrónica de los elementos del compuesto.
+wtd_entropy_ElectronAffinity,predictor,afinidad electrónica,Entropía ponderada por composición de afinidad electrónica de los elementos del compuesto.
+range_ElectronAffinity,predictor,afinidad electrónica,Rango (máximo menos mínimo) de afinidad electrónica de los elementos del compuesto.
+wtd_range_ElectronAffinity,predictor,afinidad electrónica,Rango de valores ponderados por composición de afinidad electrónica de los elementos del compuesto.
+std_ElectronAffinity,predictor,afinidad electrónica,Desviación estándar de afinidad electrónica de los elementos del compuesto.
+wtd_std_ElectronAffinity,predictor,afinidad electrónica,Desviación estándar ponderada por composición de afinidad electrónica de los elementos del compuesto.
+mean_FusionHeat,predictor,entalpía de fusión,Media aritmética de entalpía de fusión de los elementos del compuesto.
+wtd_mean_FusionHeat,predictor,entalpía de fusión,Media aritmética ponderada por composición de entalpía de fusión de los elementos del compuesto.
+gmean_FusionHeat,predictor,entalpía de fusión,Media geométrica de entalpía de fusión de los elementos del compuesto.
+wtd_gmean_FusionHeat,predictor,entalpía de fusión,Media geométrica ponderada por composición de entalpía de fusión de los elementos del compuesto.
+entropy_FusionHeat,predictor,entalpía de fusión,Entropía de la distribución derivada de la propiedad de entalpía de fusión de los elementos del compuesto.
+wtd_entropy_FusionHeat,predictor,entalpía de fusión,Entropía ponderada por composición de entalpía de fusión de los elementos del compuesto.
+range_FusionHeat,predictor,entalpía de fusión,Rango (máximo menos mínimo) de entalpía de fusión de los elementos del compuesto.
+wtd_range_FusionHeat,predictor,entalpía de fusión,Rango de valores ponderados por composición de entalpía de fusión de los elementos del compuesto.
+std_FusionHeat,predictor,entalpía de fusión,Desviación estándar de entalpía de fusión de los elementos del compuesto.
+wtd_std_FusionHeat,predictor,entalpía de fusión,Desviación estándar ponderada por composición de entalpía de fusión de los elementos del compuesto.
+mean_ThermalConductivity,predictor,conductividad térmica,Media aritmética de conductividad térmica de los elementos del compuesto.
+wtd_mean_ThermalConductivity,predictor,conductividad térmica,Media aritmética ponderada por composición de conductividad térmica de los elementos del compuesto.
+gmean_ThermalConductivity,predictor,conductividad térmica,Media geométrica de conductividad térmica de los elementos del compuesto.
+wtd_gmean_ThermalConductivity,predictor,conductividad térmica,Media geométrica ponderada por composición de conductividad térmica de los elementos del compuesto.
+entropy_ThermalConductivity,predictor,conductividad térmica,Entropía de la distribución derivada de la propiedad de conductividad térmica de los elementos del compuesto.
+wtd_entropy_ThermalConductivity,predictor,conductividad térmica,Entropía ponderada por composición de conductividad térmica de los elementos del compuesto.
+range_ThermalConductivity,predictor,conductividad térmica,Rango (máximo menos mínimo) de conductividad térmica de los elementos del compuesto.
+wtd_range_ThermalConductivity,predictor,conductividad térmica,Rango de valores ponderados por composición de conductividad térmica de los elementos del compuesto.
+std_ThermalConductivity,predictor,conductividad térmica,Desviación estándar de conductividad térmica de los elementos del compuesto.
+wtd_std_ThermalConductivity,predictor,conductividad térmica,Desviación estándar ponderada por composición de conductividad térmica de los elementos del compuesto.
+mean_Valence,predictor,valencia,Media aritmética de valencia de los elementos del compuesto.
+wtd_mean_Valence,predictor,valencia,Media aritmética ponderada por composición de valencia de los elementos del compuesto.
+gmean_Valence,predictor,valencia,Media geométrica de valencia de los elementos del compuesto.
+wtd_gmean_Valence,predictor,valencia,Media geométrica ponderada por composición de valencia de los elementos del compuesto.
+entropy_Valence,predictor,valencia,Entropía de la distribución derivada de la propiedad de valencia de los elementos del compuesto.
+wtd_entropy_Valence,predictor,valencia,Entropía ponderada por composición de valencia de los elementos del compuesto.
+range_Valence,predictor,valencia,Rango (máximo menos mínimo) de valencia de los elementos del compuesto.
+wtd_range_Valence,predictor,valencia,Rango de valores ponderados por composición de valencia de los elementos del compuesto.
+std_Valence,predictor,valencia,Desviación estándar de valencia de los elementos del compuesto.
+wtd_std_Valence,predictor,valencia,Desviación estándar ponderada por composición de valencia de los elementos del compuesto.
+critical_temp,objetivo,temperatura,"Temperatura crítica experimental de superconductividad, en kelvin."
